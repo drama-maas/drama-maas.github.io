@@ -726,7 +726,9 @@ table.cast tbody.member[hidden] { display: none; }
 .note-box p:last-child { margin-bottom: 0; }
 
 /* ---------- Boosters page ---------- */
-.cta-row { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 20px 0; }
+/* Four tiles land two by two at the reading width rather than three and a
+   stray; one per row once there is no space for two. */
+.cta-row { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); margin: 20px 0; }
 .cta {
   display: block; text-decoration: none; text-align: center;
   background: var(--green-700); color: #fff !important;

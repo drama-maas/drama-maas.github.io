@@ -15,6 +15,18 @@
       "label": "Donate",
       "note": "Every dollar goes to the club",
       "url": "https://www.zeffy.com/en-US/donation-form/donate-to-maas-drama-club"
+    },
+    {
+      "icon": "📋",
+      "label": "Meeting minutes",
+      "note": "Approved minutes from past board meetings",
+      "url": "https://drive.google.com/drive/folders/12AVCTa0AlwpTxrdsNpxd63guSX4Lsi-A?usp=sharing"
+    },
+    {
+      "icon": "🙋",
+      "label": "Board agenda request",
+      "note": "Put an item or a concern to the board",
+      "url": "https://forms.gle/JF2c1Brd3FecXmBX8"
     }
   ],
   "mission": "The Boosters is dedicated to ensuring the long-term sustainability and artistic excellence of the MAAS Drama Club. We provide the financial resources, logistical coordination, and volunteer support necessary to transform student ambition into high-quality stage performances.",
